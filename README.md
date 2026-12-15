@@ -3,7 +3,7 @@
 - **Nombre** Alexander Vargas
 - **Matrícula** 2026-0716
 - **Carrera** Ciberseguridad
-- **Sección** Pendiente de confirmar
+- **Sección** 2
 
 ## Índice
 
@@ -34,8 +34,6 @@ El repaso de ambos parciales está en NOTAS.md. El README del tema 14 contiene l
 
 ## Tres aprendizajes de la asignación
 
-Borrador para personalizar después de ejecutar los ejercicios.
-
-1. Convertir un entero a double antes de dividir permite conservar la parte decimal. Lo puedo comprobar en la división de 10 entre 4 del tema 02.
-2. Darle un método a cada opción del menú facilita seguir el código. Puedo probar la suma y la validación de entradas por separado en el tema 09.
-3. Un arreglo sirve cuando ya conozco la cantidad de categorías. Una lista me permite agregar productos a medida que llegan al inventario del tema 14.
+1. Convertir un entero a double antes de dividir permite conservar la parte decimal. La división de 10 entre 4 del tema 02 muestra la diferencia.
+2. Darle un método a cada opción del menú facilita seguir el código. El tema 09 permite probar la suma y la validación de entradas por separado.
+3. El arreglo del tema 14 guarda una cantidad fija de categorías. La lista de productos crece con cada registro.

@@ -1,28 +1,27 @@
-﻿using System.Globalization;
+// Alexander Vargas | TDS-002 | Variables y operadores.
+using Comun;
 
-namespace _02_Variables;
-
-class Program
+internal static partial class Program
 {
-    static void Main(string[] args)
+    private static void Main() => Entrada.Ejecutar(MostrarMenu);
+
+    private static void MostrarMenu()
     {
-        const int ANIO_ACTUAL = 2026;
-
-        Console.Write("Nombre: ");
-        string nombre = Console.ReadLine() ?? "";
-
-        Console.Write("Edad: ");
-        int edad = int.Parse(Console.ReadLine() ?? "");
-
-        Console.Write("Estatura: ");
-        string entradaEstatura = Console.ReadLine() ?? "";
-        double estatura = double.Parse(entradaEstatura.Replace(',', '.'), CultureInfo.InvariantCulture);
-
-        int anioNacimiento = ANIO_ACTUAL - edad;
-
-        Console.WriteLine($"Nombre: {nombre}");
-        Console.WriteLine($"Edad: {edad} años");
-        Console.WriteLine($"Estatura: {estatura:0.00} m");
-        Console.WriteLine($"Año de nacimiento estimado: {anioNacimiento}");
+        int opcion;
+        do
+        {
+            Console.WriteLine("\nVariables y operadores");
+            Console.WriteLine("1. Ficha de datos");
+            Console.WriteLine("2. Operadores en acción");
+            Console.WriteLine("3. Precedencia");
+            Console.WriteLine("0. Salir");
+            opcion = Entrada.Entero("Opción: ", 0, 3);
+            switch (opcion)
+            {
+                case 1: Ficha(); break;
+                case 2: Operadores(); break;
+                case 3: Precedencia(); break;
+            }
+        } while (opcion != 0);
     }
 }

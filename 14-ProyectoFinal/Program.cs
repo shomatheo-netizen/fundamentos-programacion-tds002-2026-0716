@@ -12,8 +12,13 @@ internal static partial class Program
         int opcion;
         do
         {
+            Console.WriteLine("1. Registrar producto");
             Console.WriteLine("0. Salir");
-            opcion = Entrada.Entero("Opción: ", 0, 0);
+            opcion = Entrada.Entero("Opción: ", 0, 1);
+            switch (opcion)
+            {
+                case 1: Registrar(); break;
+            }
         } while (opcion != 0);
 
         Console.WriteLine("Inventario cerrado.");

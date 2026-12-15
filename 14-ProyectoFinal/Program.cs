@@ -17,8 +17,9 @@ internal static partial class Program
             Console.WriteLine("3. Buscar por código");
             Console.WriteLine("4. Registrar entrada");
             Console.WriteLine("5. Registrar salida");
+            Console.WriteLine("6. Ver resumen");
             Console.WriteLine("0. Salir");
-            opcion = Entrada.Entero("Opción: ", 0, 5);
+            opcion = Entrada.Entero("Opción: ", 0, 6);
             switch (opcion)
             {
                 case 1: Registrar(); break;
@@ -26,6 +27,7 @@ internal static partial class Program
                 case 3: Buscar(); break;
                 case 4: MoverExistencias(true); break;
                 case 5: MoverExistencias(false); break;
+                case 6: MostrarResumen(); break;
             }
         } while (opcion != 0);
 

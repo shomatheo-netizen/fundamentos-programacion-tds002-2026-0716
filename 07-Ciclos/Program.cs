@@ -1,43 +1,31 @@
-﻿namespace _07_Ciclos;
+// Alexander Vargas | TDS-002 | Ciclos.
+using Comun;
 
-class Program
+internal static partial class Program
 {
-    static void Main(string[] args)
-    {
-        const int LIMITE = 12;
-        int numero;
-        bool esValido;
+    private static void Main() => Entrada.Ejecutar(MostrarMenu);
 
+    private static void MostrarMenu()
+    {
+        int opcion;
         do
         {
-            Console.Write($"entero entre 1 y {LIMITE}: ");
-            string? entrada = Console.ReadLine();
-
-            if (entrada == null)
+            Console.WriteLine("\nCiclos");
+            Console.WriteLine("1. Tabla de multiplicar");
+            Console.WriteLine("2. Menú que no muere");
+            Console.WriteLine("3. Adivina el número");
+            Console.WriteLine("4. Pirámide");
+            Console.WriteLine("5. Break y continue");
+            Console.WriteLine("0. Salir");
+            opcion = Entrada.Entero("Opción: ", 0, 5);
+            switch (opcion)
             {
-                return;
+                case 1: Tabla(); break;
+                case 2: MenuOperaciones(); break;
+                case 3: Adivinar(); break;
+                case 4: Piramide(); break;
+                case 5: Saltos(); break;
             }
-
-            esValido = int.TryParse(entrada, out numero) && numero >= 1 && numero <= LIMITE;
-
-            if (!esValido)
-            {
-                Console.WriteLine("Numero invalido");
-            }
-        } while (!esValido);
-
-        int contador = 1;
-        int suma = 0;
-
-        while (contador <= LIMITE)
-        {
-            int resultado = numero * contador;
-            Console.WriteLine($"{numero} x {contador} = {resultado}");
-
-            suma += resultado;
-            contador++;
-        }
-
-        Console.WriteLine($"Suma de los resultados: {suma}");
+        } while (opcion != 0);
     }
 }

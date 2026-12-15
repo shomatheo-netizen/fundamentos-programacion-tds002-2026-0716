@@ -15,13 +15,17 @@ internal static partial class Program
             Console.WriteLine("1. Registrar producto");
             Console.WriteLine("2. Listar inventario");
             Console.WriteLine("3. Buscar por código");
+            Console.WriteLine("4. Registrar entrada");
+            Console.WriteLine("5. Registrar salida");
             Console.WriteLine("0. Salir");
-            opcion = Entrada.Entero("Opción: ", 0, 3);
+            opcion = Entrada.Entero("Opción: ", 0, 5);
             switch (opcion)
             {
                 case 1: Registrar(); break;
                 case 2: Listar(); break;
                 case 3: Buscar(); break;
+                case 4: MoverExistencias(true); break;
+                case 5: MoverExistencias(false); break;
             }
         } while (opcion != 0);
 
